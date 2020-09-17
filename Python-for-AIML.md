@@ -1,5 +1,3 @@
-# Python
-
 ## Python Keywords:
 * Keywords are the reserved words in python.
 * We can't use a keyword as a variable name, function name, or any other identifier.

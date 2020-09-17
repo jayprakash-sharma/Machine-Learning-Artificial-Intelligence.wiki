@@ -18,8 +18,8 @@ Rules for Writing Identifiers:
 * In general, it is a good idea to write comments while you are writing or updating a program as it is easy to forget your thought process later on, and comments written later may be less useful in the long term.
 * In Python, we use the hash (#) symbol to start writing a comment.  
 Example:  
-<code>#Print Hello, world to console/n  
-print("Hello, world")</code>  
+<code>#Print Hello, world to console</code>  
+<code>print("Hello, world")</code>  
 Output: Hello, world
 ## 4. Python Indentation
 * Most of the programming languages like C, C++, Java use braces { } to define a block of code. Python uses indentation.
@@ -28,7 +28,7 @@ Output: Hello, world
 * Indentation can be ignored in line continuation. But it's a good idea to always indent. It makes the code more readable.  
 Example:  
 <code>for i in range(5):</code>  
-<code><indent>print(i)</code> 
+<code>print(i)</code>  
 Output:  
 0  
 1  

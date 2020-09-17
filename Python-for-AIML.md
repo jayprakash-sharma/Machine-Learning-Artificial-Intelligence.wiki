@@ -46,7 +46,7 @@ Example:
 <code>c = "ML"</code>
 ## 6. Data Types
 Every value in Python has a datatype. Since everything is an object in Python programming, data types are actually classes and variables are instance (object) of these classes. We can use the type() function to know which class a variable or a value belongs to and the isinstance() function to check if an object belongs to a particular class.
-* Numbers: Integers, floating-point numbers, and complex numbers falls under the Python numbers category. They are defined as int, float, and complex class in Python.
+* Numbers: Integers, floating-point numbers, and complex numbers fall under the Python numbers category. They are defined as int, float, and complex class in Python.
 * Boolean: Boolean represents the truth values False and True
 * Python Strings: A string in Python consists of a series or sequence of characters - letters, numbers, and special characters. We can use single quotes or double quotes to represent strings.
 * Python List: List is an ordered sequence of items. It is one of the most used data type in Python and is very flexible. All the items in a list do not need to be of the same type. Declaring a list is, Items separated by commas are enclosed within brackets [ ]. Lists are mutable, meaning, the value of elements of a list can be altered.

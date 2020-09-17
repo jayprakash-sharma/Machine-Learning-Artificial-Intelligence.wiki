@@ -35,3 +35,22 @@ Output:
 2  
 3  
 4
+## 5. Variables
+* A variable is a location in memory used to store some data (value).
+* They are given unique names to differentiate between different memory locations. The rules for writing a variable name is the same as the rules for writing identifiers in Python.
+* We don't need to declare a variable before using it. In Python, we simply assign a value to a variable and it will exist. We don't even have to declare the type of the variable. This is handled internally according to the type of value we assign to the variable.
+Example:  
+<code>#We use the assignment operator (=) to assign values to a variable</code>  
+<code>a = 10</code>  
+<code>b = 5.5</code>  
+<code>c = "ML"</code>
+## 6. Data Types
+Every value in Python has a datatype. Since everything is an object in Python programming, data types are actually classes and variables are instance (object) of these classes. We can use the type() function to know which class a variable or a value belongs to and the isinstance() function to check if an object belongs to a particular class.
+* Numbers: Integers, floating-point numbers, and complex numbers falls under the Python numbers category. They are defined as int, float, and complex class in Python.
+* Boolean: Boolean represents the truth values False and True
+* Python Strings: A string in Python consists of a series or sequence of characters - letters, numbers, and special characters. We can use single quotes or double quotes to represent strings.
+* Python List: List is an ordered sequence of items. It is one of the most used data type in Python and is very flexible. All the items in a list do not need to be of the same type. Declaring a list is, Items separated by commas are enclosed within brackets [ ]. Lists are mutable, meaning, the value of elements of a list can be altered.
+* Python Tuple: Tuple is an ordered sequence of items the same as the list. The only difference is that tuples are immutable. Tuples once created cannot be modified.
+* Python Set: Set is an unordered collection of unique items. Set is defined by values separated by a comma inside braces { }. Items in a set are not ordered. We can perform set operations like union, intersection on two sets. Set have unique values.
+* Python Dictionary: Dictionary is an unordered collection of key-value pairs. In Python, dictionaries are defined within braces {} with each item being a pair in the form key:value. Key and value can be of any type.
+

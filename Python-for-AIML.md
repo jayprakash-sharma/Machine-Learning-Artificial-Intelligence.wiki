@@ -28,7 +28,7 @@ Output: Hello, world
 * Indentation can be ignored in line continuation. But it's a good idea to always indent. It makes the code more readable.  
 Example:  
 for i in range(5):  
-    print(i)  
+<pre><code>print(i)</code></pre>  
 Output  
 0  
 1  

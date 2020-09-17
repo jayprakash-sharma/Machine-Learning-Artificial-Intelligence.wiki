@@ -1,7 +1,7 @@
 ## 1. Python Keywords
 * Keywords are the reserved words in python.
 * We can't use a keyword as a variable name, function name, or any other identifier.
-* Keywords are case sensitive.
+* Keywords are case sensitive.  
 Example:  
 ['False', 'None', 'True', 'and', 'as', 'assert', 'async', 'await', 'break', 'class', 'continue', 'def', 'del', 'elif', 'else', 'except', 'finally', 'for', 'from', 'global', 'if', 'import', 'in', 'is', 'lambda', 'nonlocal', 'not', 'or', 'pass', 'raise', 'return', 'try', 'while', 'with', 'yield']
 Total number of keywords  35
@@ -16,7 +16,7 @@ Rules for Writing Identifiers:
 * Comments are lines that exist in computer programs that are ignored by compilers and interpreters.
 * Including comments in programs makes code more readable for humans as it provides some information or explanation about what each part of a program is doing.
 * In general, it is a good idea to write comments while you are writing or updating a program as it is easy to forget your thought process later on, and comments written later may be less useful in the long term.
-* In Python, we use the hash (#) symbol to start writing a comment.
+* In Python, we use the hash (#) symbol to start writing a comment.  
 Example:  
 #Print Hello, world to console  
 print("Hello, world")  
@@ -25,10 +25,10 @@ Output: Hello, world
 * Most of the programming languages like C, C++, Java use braces { } to define a block of code. Python uses indentation.
 * A code block (body of a function, loop, etc.) starts with indentation and ends with the first unindented line. The amount of indentation is up to you, but it must be consistent throughout that block.
 * Generally four whitespaces are used for indentation and is preferred over tabs.
-* Indentation can be ignored in line continuation. But it's a good idea to always indent. It makes the code more readable.
+* Indentation can be ignored in line continuation. But it's a good idea to always indent. It makes the code more readable.  
 Example:  
 for i in range(5):  
-/t  print(i)  
+    print(i)  
 Output  
 0  
 1  

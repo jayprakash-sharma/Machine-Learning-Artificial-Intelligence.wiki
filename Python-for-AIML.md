@@ -4,6 +4,6 @@
 * Keywords are case sensitive
 
 `#Get all keywords in python 3.6
-import keyword
-print(keyword.kwlist)
-print("Total number of keywords ", len(keyword.kwlist))`
+/nimport keyword
+/nprint(keyword.kwlist)
+/nprint("Total number of keywords ", len(keyword.kwlist))`

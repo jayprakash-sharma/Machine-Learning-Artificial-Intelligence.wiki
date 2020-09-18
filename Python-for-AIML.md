@@ -27,7 +27,7 @@ Output: Hello, world
 * Generally four whitespaces are used for indentation and is preferred over tabs.
 * Indentation can be ignored in line continuation. But it's a good idea to always indent. It makes the code more readable.Example:  
 `for i in range(5):`  
-<space>`print(i)`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`print(i)`  
 Output:  
 0  
 1  
@@ -57,4 +57,4 @@ Every value in Python has a datatype. Since everything is an object in Python pr
 * Python Set: Set is an unordered collection of unique items. Set is defined by values separated by a comma inside braces { }. Items in a set are not ordered. We can perform set operations like union, intersection on two sets. Set have unique values. Example:
 `a = {10, 30, 20, 40, 5}`
 * Python Dictionary: Dictionary is an unordered collection of key-value pairs. In Python, dictionaries are defined within braces {} with each item being a pair in the form key:value. Key and value can be of any type. Example:  
-d = {'a': "apple", 'b': "bat"}
+`d = {'a': "apple", 'b': "bat"}`
